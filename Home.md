@@ -1,8 +1,8 @@
-![Logo](https://drive.google.com/file/d/1FaSLJJGnsen32LG0Z15BiAPs7ZPIZNma/view?usp=sharing)
+![LOGO](https://drive.google.com/file/d/1FaSLJJGnsen32LG0Z15BiAPs7ZPIZNma/view?usp=sharing)
 
 <h2 style="padding:3px;background-color:yellow;color:black;text-align:center;"> Team Information </h2>
 <div style="column-count:1;moz-column-count:1; -webkit-column-count:1;display:flex">
-[[File:TeamSara.jpg||900px||thumb|center|Team Image]]
+![Team](https://drive.google.com/file/d/1IaVTAIHdIfeqO4KLSHrTbMONv24pd5wS/view?usp=sharing)
 </div>
 
 <br>
